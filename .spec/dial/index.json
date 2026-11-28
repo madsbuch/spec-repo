@@ -76,7 +76,16 @@
     },
     {
       "id": "dial.ENT-4",
-      "text": "With tabs along the bottom, the entry is not a tab: it sits in the top corner opposite the screen's title, on each screen the tabs lead to."
+      "text": "With tabs along the bottom, the entry is the last tab, at the opposite end from the app's own places.",
+      "history": [
+        {
+          "version": 1,
+          "text": "With tabs along the bottom, the entry is not a tab: it sits in the top corner opposite the screen's title, on each screen the tabs lead to.",
+          "reason": "The entry belongs at the opposite end of the menu, as with a menu along the top or down the side; it need not leave the tabs.",
+          "date": "2026-11-28"
+        }
+      ],
+      "version": 2
     },
     {
       "id": "dial.ENT-5",
